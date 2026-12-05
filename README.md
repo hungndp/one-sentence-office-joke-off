@@ -6,11 +6,11 @@
 
 One original one-sentence office joke, deadpan understatement: one unblock request answered by locking the whole network — for make.fun's "The One-Sentence Office Joke-Off" bounty ($2 in USDC).
 
-The joke's shape: a named second party (IT) reframes the request, a precise time pair (10:04 ask, 10:11 lock) grounds the scene, one escalating consequence follows, and the twist — the outage billed as focus time — lands last.
+The joke's shape: a named second party (IT) reframes the request, a precise time pair (10:04 ask, 10:11 lock) grounds the scene, one escalating consequence follows, and the twist — 7 elapsed minutes logged as a full hour of focus time — lands last.
 
-The line `main.ts` writes to `/output/entry.txt` (120 characters, no trailing newline):
+The line `main.ts` writes to `/output/entry.txt` (130 characters, no trailing newline):
 
-> I asked IT to unblock one website at 10:04 AM; by 10:11 they had locked the network and logged 47 minutes of focus time.
+> I asked IT to unblock one website at 10:04 AM; by 10:11 they locked the network and logged the 7 minutes as an hour of focus time.
 
 ## Run it
 
